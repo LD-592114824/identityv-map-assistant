@@ -1,12 +1,19 @@
 {
   "release": {
     "product_id": "FeixiaLedi.IdentityVTreasureAssistant",
-    "version": "2.2.0",
-    "url": "https://github.com/LD-592114824/identityv-map-assistant/releases/download/v2.2.0/IdentityVTreasureAssistant-2.2.0-Setup.exe",
-    "size": 1801398590,
-    "sha256": "62da391b71a39bc1be2cc41cc1b12c26fe9be4b7316050626706e451beb4e0e8",
-    "published_at": "2026-11-10T07:09:43.972258+00:00",
-    "announcement": "2.2.0｜路线编辑与逐层补充\n\n【路线工坊】\n自定义路线现在可以逐层补充到同一地图组，不必一次导入全部楼层。遇到重复楼层时，可并排查看新旧路线，再选择保留或替换；默认保留已有内容。\n\n【编辑自己的路线】\n可从干净底图或现有路线副本开始绘制，支持画笔、折线、箭头、擦除、序号标记和文本。文本支持中英文、多行、字号、颜色与透明度；支持移动、撤销/重做、草稿恢复及预览保存。\n\n【小抄与热键】\n单图模式新增楼层切换按钮，默认 F6，可在“操作与热键”中修改。浏览其它楼层不会更改实际定位楼层，下一次定位成功后回到当前楼层。多图模式不显示此按钮。\n修改快捷键后，相关按钮、操作提示及恢复页面的热键文字同步更新。\n\n【升级与资源】\n升级保留个人设置、自定义路线和草稿；自定义路线未覆盖的楼层继续使用当前内置版本。帮助与声明保持原样。\n用户版继续关闭自动 ROI、掩膜、候选匹配图和计时记录等开发样本保存，保留必要的运行与故障日志。\n磷光症困难 06 底图、困难展十 09/14 路线仍暂缺。\n"
+    "version": "2.3.0",
+    "url": "https://github.com/LD-592114824/identityv-map-assistant/releases/download/v2.3.0/IdentityVTreasureAssistant-2.3.0-Setup.exe",
+    "size": 1989051934,
+    "sha256": "2f192c299a13a8f8f9a3df560e134ae8970521f73512c343eff382f3563e97ee",
+    "published_at": "2026-12-02T12:07:52.827851+00:00",
+    "announcement": "2.3.0｜磷光症新增地图与双作者路线\n\n【新增地图】\n新增困难 16–25 号、噩梦 16–20 号，共 15 张地图。新图已接入入口识别、楼层定位和虚像对齐；入口相似时仍可继续探索，再手动锁定。\n\n【路线图】\n展十路线覆盖本批全部 15 张新图。凉哈皮路线覆盖困难 16–25 号及噩梦 16、17、19、20 号。两版均提供 -1 至 -3 楼路线；-4 楼显示干净底图。噩梦 18 号暂无凉哈皮原稿，可选择展十路线。\n\n【2.2.0 用户可下载升级补丁】\n打开官网 https://feixialedi.com/#release，选择「2.2.0 升级补丁」（约 194 MiB）。退出助手，运行补丁并选择原安装目录。补丁校验原文件，只替换有变化的内容，保留个人设置和自定义路线。\n首次安装、其他版本或补丁校验未通过时，请选择「下载完整安装包」。2.2.0 软件内原有的直接下载按钮仍提供完整包。\n",
+    "patch": {
+      "from_version": "2.2.0",
+      "to_version": "2.3.0",
+      "url": "https://github.com/LD-592114824/identityv-map-assistant/releases/download/v2.3.0/IdentityVTreasureAssistant-2.2.0-to-2.3.0-Patch.exe",
+      "size": 202811516,
+      "sha256": "14a7e58d2d3facfbc425b1e858c1fbee5d33f18500978ab0f7a4342e47d1e2f5"
+    }
   },
-  "signature": "9cAEQWJwhl7MU4Cd0VCLALs7gSfaf0GcyvarL50wmzp+znZcyQ05HZgJaj8fJhXoIbFOnqAU4+8M5jZsd6nkDA=="
+  "signature": "HsDz/nx9BK0CmREo0TlJtapJrQKG2YoxVrgEACjRhcRo1AIJbITkGJriP6L5M+7atuEi1oQDay8Ttx68IJF4Aw=="
 }
