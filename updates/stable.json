@@ -1,19 +1,19 @@
 {
   "release": {
     "product_id": "FeixiaLedi.IdentityVTreasureAssistant",
-    "version": "2.3.0",
-    "url": "https://github.com/LD-592114824/identityv-map-assistant/releases/download/v2.3.0/IdentityVTreasureAssistant-2.3.0-Setup.exe",
-    "size": 1989051934,
-    "sha256": "2f192c299a13a8f8f9a3df560e134ae8970521f73512c343eff382f3563e97ee",
-    "published_at": "2026-12-02T12:07:52.827851+00:00",
-    "announcement": "2.3.0｜磷光症新增地图与双作者路线\n\n【新增地图】\n新增困难 16–25 号、噩梦 16–20 号，共 15 张地图。新图已接入入口识别、楼层定位和虚像对齐；入口相似时仍可继续探索，再手动锁定。\n\n【路线图】\n展十路线覆盖本批全部 15 张新图。凉哈皮路线覆盖困难 16–25 号及噩梦 16、17、19、20 号。两版均提供 -1 至 -3 楼路线；-4 楼显示干净底图。噩梦 18 号暂无凉哈皮原稿，可选择展十路线。\n\n【2.2.0 用户可下载升级补丁】\n打开官网 https://feixialedi.com/#release，选择「2.2.0 升级补丁」（约 194 MiB）。退出助手，运行补丁并选择原安装目录。补丁校验原文件，只替换有变化的内容，保留个人设置和自定义路线。\n首次安装、其他版本或补丁校验未通过时，请选择「下载完整安装包」。2.2.0 软件内原有的直接下载按钮仍提供完整包。\n",
+    "version": "2.4.0",
+    "url": "https://github.com/LD-592114824/identityv-map-assistant/releases/download/v2.4.0/IdentityVTreasureAssistant-2.4.0-Setup.exe",
+    "size": 1632599236,
+    "sha256": "3b5ed2c71cc0112588d89bcb8f9b65e1049236e363cedf2f496763378b515f05",
+    "published_at": "2026-12-28T18:28:23.324511+00:00",
+    "announcement": "2.4.0｜磷光症识别与跨层定位更新\n\n【地图与路线】\n新增噩梦 21–35 号地图及展十的 B1 至 B4 四层路线。磷光症现有困难 24 张、噩梦 35 张，共 236 层。新增地图暂未收录凉哈皮路线，可选择展十或干净底图。\n\n【如何锁定地图】\n按 G 查看第一候选，即使置信度低也可以按 Enter 锁定。刚进图时结构相似，建议多走一段再确认。\n若小抄提示 B1 同形，第一次 Enter 只锁定 B1。到 B2 请先按 G，再按 Enter 确认编号。看到编号已锁定后再进 B3。\n\n【识别与定位】\n新版地图编号网络和跨层定位网络已接入。对齐会参考跨层落点和连续画面。程序自动选择可用的推理后端，没有独立显卡也能使用 CPU。安装包自带运行环境，无需另装 Python 或 CUDA。\n\n【2.3.0 升级补丁】\n打开官网 https://feixialedi.com/#release，选择“2.3.0 升级补丁”（约 129 MiB）。请先退出助手，运行补丁并选择原安装目录。升级保留个人设置和自定义路线。\n首次安装、其他版本或补丁校验未通过时，请使用完整安装包。软件内“下载并更新”按钮仍下载完整安装包。\n",
     "patch": {
-      "from_version": "2.2.0",
-      "to_version": "2.3.0",
-      "url": "https://github.com/LD-592114824/identityv-map-assistant/releases/download/v2.3.0/IdentityVTreasureAssistant-2.2.0-to-2.3.0-Patch.exe",
-      "size": 202811516,
-      "sha256": "14a7e58d2d3facfbc425b1e858c1fbee5d33f18500978ab0f7a4342e47d1e2f5"
+      "from_version": "2.3.0",
+      "to_version": "2.4.0",
+      "url": "https://github.com/LD-592114824/identityv-map-assistant/releases/download/v2.4.0/IdentityVTreasureAssistant-2.3.0-to-2.4.0-Patch.exe",
+      "size": 134799039,
+      "sha256": "a0134a95bbf679d6953f4570b3e54b642b3bc87f738c95ff254e3fbe91bcd63b"
     }
   },
-  "signature": "HsDz/nx9BK0CmREo0TlJtapJrQKG2YoxVrgEACjRhcRo1AIJbITkGJriP6L5M+7atuEi1oQDay8Ttx68IJF4Aw=="
+  "signature": "iiYm2EZ+s15lHgwI8osTQxMxMTJ55RAeG7ETUEdKMOhZgp0LZ1cina0y+VEwWHrGYNHVaI6nEBViR+B7P4nYAg=="
 }
